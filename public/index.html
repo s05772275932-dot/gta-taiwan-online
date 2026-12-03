@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTA Taiwan｜台灣風雲</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"></div>
+<div id="hud">
+  <div class="brand">TAIWAN <b>風雲</b><small>西門町 · ONLINE PROTOTYPE</small></div>
+  <div class="stats"><span id="mode">步行中</span><span>現金 $ 20,000</span><span id="online">線上 1 人</span></div>
+  <div class="help"><b>操作</b><br>W A S D：移動／駕駛<br>滑鼠：環視　Shift：加速<br>E：上車／下車　空白鍵：煞車</div>
+  <div id="toast">歡迎來到台北西門町！</div>
+</div>
+<div id="setup" class="panel">
+  <h1>建立你的角色</h1>
+  <label>角色名稱 <input id="playerName" maxlength="16" value="台北玩家"></label>
+  <label>服裝顏色 <input id="playerColor" type="color" value="#35a7ff"></label>
+  <button id="startBtn">進入西門町</button>
+  <p>這是第一版可玩原型。多人連線需將伺服器部署到公開主機。</p>
+</div>
+<div id="crosshair">+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script type="module" src="game.js"></script>
+</body></html>
